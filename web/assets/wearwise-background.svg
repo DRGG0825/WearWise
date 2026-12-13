@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1100" preserveAspectRatio="none">
+  <g fill="none" stroke="#a77c50" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".42">
+    <!-- Clothes hanger -->
+    <g transform="translate(28 70) rotate(-9) scale(1.35)">
+      <path d="M20 9c0-8 12-8 12 0 0 4-4 5-6 8v5L4 37c-3 2-2 5 1 5h43c3 0 4-3 1-5L26 22"/>
+    </g>
+    <!-- Measuring tape -->
+    <g transform="translate(1275 225) scale(1.25) rotate(-17 24 20)">
+      <path d="M3 18c10-8 19 7 30 1 9-5 13-5 16-3v11c-5-3-9-1-16 3C22 36 13 21 3 29z"/>
+      <path d="M9 16v6m6-3v4m6-1v6m6-3v4m6-10v6m6-10v5m6-6v6"/>
+    </g>
+    <!-- Leaf sprig -->
+    <g transform="translate(82 305) rotate(12) scale(1.3)">
+      <path d="M4 57C10 35 25 16 43 3M13 35C3 33 3 24 5 20c8 1 12 6 10 13M22 23c-2-9 2-14 8-16 2 7 0 12-8 16M26 20c8-8 15-7 19-4-3 6-10 9-19 6M11 43c8-7 15-6 18-3-3 6-9 8-18 5"/>
+    </g>
+    <!-- Scissors -->
+    <g transform="translate(1345 460) scale(1.3) rotate(16 20 25)">
+      <ellipse cx="10" cy="12" rx="6" ry="9"/><ellipse cx="29" cy="12" rx="6" ry="9"/>
+      <path d="M14 19l19 34M25 19L7 53M18 29l3 4"/>
+    </g>
+    <!-- Thread spool -->
+    <g transform="translate(38 610) rotate(-10) scale(1.3)">
+      <ellipse cx="19" cy="6" rx="15" ry="4"/><path d="M5 6v28c0 5 28 5 28 0V6M5 32c3 4 25 4 28 0M8 12l22 5M8 18l22 5M8 24l22 5M33 35c17 0 19 11 12 17-6 5-12 4-12 12"/>
+    </g>
+    <!-- Folded top -->
+    <g transform="translate(1270 755) rotate(9) scale(1.35)">
+      <path d="M11 7l10-4c3 6 10 6 13 0l10 4 7 12-6 4v25H10V23l-6-4zM10 42h35M17 8c2 10 18 10 21 0"/>
+    </g>
+    <!-- Button and small sparkles -->
+    <g transform="translate(105 970) scale(1.25)"><circle cx="21" cy="21" r="18"/><circle cx="21" cy="21" r="13"/><circle cx="17" cy="17" r="1.5"/><circle cx="25" cy="17" r="1.5"/><circle cx="17" cy="25" r="1.5"/><circle cx="25" cy="25" r="1.5"/></g>
+    <path d="M1398 948c0 8-3 11-10 11 7 0 10 3 10 11 0-8 3-11 10-11-7 0-10-3-10-11zM31 550c0 5-2 7-7 7 5 0 7 2 7 7 0-5 2-7 7-7-5 0-7-2-7-7z"/>
+  </g>
+  <!-- Illustrations across the centre stay behind all page content. -->
+  <g fill="none" stroke="#a77c50" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".42">
+    <g transform="translate(325 115) rotate(-13) scale(1.5)">
+      <path d="M20 9c0-8 12-8 12 0 0 4-4 5-6 8v5L4 37c-3 2-2 5 1 5h43c3 0 4-3 1-5L26 22"/>
+    </g>
+    <g transform="translate(925 315) rotate(12) scale(1.45)">
+      <path d="M4 57C10 35 25 16 43 3M13 35C3 33 3 24 5 20c8 1 12 6 10 13M22 23c-2-9 2-14 8-16 2 7 0 12-8 16M26 20c8-8 15-7 19-4-3 6-10 9-19 6M11 43c8-7 15-6 18-3-3 6-9 8-18 5"/>
+    </g>
+    <g transform="translate(610 435) rotate(-12) scale(1.5)">
+      <ellipse cx="19" cy="6" rx="15" ry="4"/><path d="M5 6v28c0 5 28 5 28 0V6M5 32c3 4 25 4 28 0M8 12l22 5M8 18l22 5M8 24l22 5M33 35c17 0 19 11 12 17-6 5-12 4-12 12"/>
+    </g>
+    <g transform="translate(295 730) rotate(10) scale(1.4)">
+      <path d="M11 7l10-4c3 6 10 6 13 0l10 4 7 12-6 4v25H10V23l-6-4zM10 42h35M17 8c2 10 18 10 21 0"/>
+    </g>
+    <g transform="translate(1030 900) scale(1.5)"><circle cx="21" cy="21" r="18"/><circle cx="21" cy="21" r="13"/><circle cx="17" cy="17" r="1.5"/><circle cx="25" cy="17" r="1.5"/><circle cx="17" cy="25" r="1.5"/><circle cx="25" cy="25" r="1.5"/></g>
+    <g transform="translate(720 900) rotate(15) scale(1.2)">
+      <path d="M3 18c10-8 19 7 30 1 9-5 13-5 16-3v11c-5-3-9-1-16 3C22 36 13 21 3 29zM9 16v6m6-3v4m6-1v6m6-3v4m6-10v6m6-10v5m6-6v6"/>
+    </g>
+    <g transform="translate(425 520) rotate(-18) scale(1.15)">
+      <ellipse cx="10" cy="12" rx="6" ry="9"/><ellipse cx="29" cy="12" rx="6" ry="9"/><path d="M14 19l19 34M25 19L7 53M18 29l3 4"/>
+    </g>
+    <g transform="translate(820 90) rotate(15) scale(1.25)">
+      <path d="M11 7l10-4c3 6 10 6 13 0l10 4 7 12-6 4v25H10V23l-6-4zM10 42h35M17 8c2 10 18 10 21 0"/>
+    </g>
+    <g transform="translate(1090 610) rotate(-12) scale(1.15)">
+      <path d="M20 9c0-8 12-8 12 0 0 4-4 5-6 8v5L4 37c-3 2-2 5 1 5h43c3 0 4-3 1-5L26 22"/>
+    </g>
+    <g transform="translate(255 440) rotate(18) scale(1.1)">
+      <circle cx="21" cy="21" r="18"/><circle cx="21" cy="21" r="13"/><circle cx="17" cy="17" r="1.5"/><circle cx="25" cy="17" r="1.5"/><circle cx="17" cy="25" r="1.5"/><circle cx="25" cy="25" r="1.5"/>
+    </g>
+    <g transform="translate(800 680) rotate(-18) scale(1.2)">
+      <path d="M4 57C10 35 25 16 43 3M13 35C3 33 3 24 5 20c8 1 12 6 10 13M22 23c-2-9 2-14 8-16 2 7 0 12-8 16M26 20c8-8 15-7 19-4-3 6-10 9-19 6M11 43c8-7 15-6 18-3-3 6-9 8-18 5"/>
+    </g>
+    <g transform="translate(1150 90) rotate(14) scale(1.1)">
+      <ellipse cx="19" cy="6" rx="15" ry="4"/><path d="M5 6v28c0 5 28 5 28 0V6M5 32c3 4 25 4 28 0M8 12l22 5M8 18l22 5M8 24l22 5M33 35c17 0 19 11 12 17-6 5-12 4-12 12"/>
+    </g>
+    <path d="M700 160c0 9-4 13-13 13 9 0 13 4 13 13 0-9 4-13 13-13-9 0-13-4-13-13zM960 650c0 8-3 11-11 11 8 0 11 3 11 11 0-8 3-11 11-11-8 0-11-3-11-11z"/>
+  </g>
+</svg>
